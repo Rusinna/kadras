@@ -1,0 +1,5 @@
+# KADRAS: aplankų turinio sąrašai nerodomi, nustatymų ir pagalbiniai failai iš naršyklės nepasiekiami
+Options -Indexes
+<FilesMatch "^(config|marsrutai)\.php$|\.(log|md|sql|json)$">
+    Require all denied
+</FilesMatch>

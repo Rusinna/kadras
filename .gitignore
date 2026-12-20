@@ -1,0 +1,7 @@
+# Imituoti el. laiskai (generuojami)
+irankiai/laiskai.txt
+# Vartotoju ikelti failai
+uploads/*
+!uploads/.htaccess
+.DS_Store
+Thumbs.db

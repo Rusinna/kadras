@@ -1,0 +1,1069 @@
+{
+ "owners": {
+  "tomas": {
+   "name": "Tomas J.",
+   "addr": "Žirmūnų g. 68, Vilnius"
+  },
+  "egle": {
+   "name": "Eglė V.",
+   "addr": "Kalvarijų g. 98, Vilnius"
+  },
+  "lukas": {
+   "name": "Lukas M.",
+   "addr": "Savanorių pr. 120, Vilnius"
+  },
+  "darius": {
+   "name": "Darius K.",
+   "addr": "Ukmergės g. 220, Vilnius"
+  }
+ },
+ "cats": {
+  "kameros": "Kameros",
+  "objektyvai": "Objektyvai",
+  "apsvietimas": "Apšvietimas",
+  "fonai": "Fonai",
+  "priedai": "Priedai"
+ },
+ "items": [
+  {
+   "id": "sony-a7iii",
+   "name": "Sony A7 III",
+   "brand": "Sony",
+   "cat": "kameros",
+   "price": 29,
+   "rate": 4.8,
+   "rev": 23,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Jutiklis",
+     "Pilno kadro, 24,2 MP"
+    ],
+    [
+     "Vaizdo įrašymas",
+     "4K 30p"
+    ],
+    [
+     "Komplekte",
+     "2 baterijos, kroviklis, kortelė 64 GB"
+    ]
+   ]
+  },
+  {
+   "id": "canon-r5",
+   "name": "Canon EOS R5",
+   "brand": "Canon",
+   "cat": "kameros",
+   "price": 60,
+   "rate": 4.9,
+   "rev": 31,
+   "owner": "tomas",
+   "status": "partial",
+   "pick": "locker",
+   "specs": [
+    [
+     "Jutiklis",
+     "Pilno kadro, 45 MP"
+    ],
+    [
+     "Vaizdo įrašymas",
+     "8K 30p"
+    ],
+    [
+     "Komplekte",
+     "2 baterijos, kroviklis, CFexpress 128 GB"
+    ]
+   ]
+  },
+  {
+   "id": "sony-fe2470",
+   "name": "Sony FE 24-70 mm f/2.8 GM",
+   "brand": "Sony",
+   "cat": "objektyvai",
+   "price": 25,
+   "rate": 4.9,
+   "rev": 17,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Tvirtinimas",
+     "Sony E"
+    ],
+    [
+     "Židinio nuotolis",
+     "24–70 mm"
+    ],
+    [
+     "Šviesumas",
+     "f/2.8"
+    ]
+   ]
+  },
+  {
+   "id": "godox-ad600",
+   "name": "Godox AD600 Pro",
+   "brand": "Godox",
+   "cat": "apsvietimas",
+   "price": 22,
+   "rate": 4.6,
+   "rev": 12,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Galia",
+     "600 Ws"
+    ],
+    [
+     "Valdymas",
+     "Godox X sistema (2,4 GHz)"
+    ],
+    [
+     "Komplekte",
+     "baterija, kroviklis, reflektorius"
+    ]
+   ]
+  },
+  {
+   "id": "nanlite-720",
+   "name": "Nanlite Forza 720",
+   "brand": "Nanlite",
+   "cat": "apsvietimas",
+   "price": 35,
+   "rate": 4.7,
+   "rev": 8,
+   "owner": "tomas",
+   "status": "partial",
+   "pick": "live",
+   "specs": [
+    [
+     "Galia",
+     "720 W (LED)"
+    ],
+    [
+     "Spalvinė temperatūra",
+     "5600 K"
+    ],
+    [
+     "Komplekte",
+     "stovas, valdymo blokas, reflektorius"
+    ]
+   ]
+  },
+  {
+   "id": "godox-sl60",
+   "name": "Godox SL60W šviestuvas",
+   "brand": "Godox",
+   "cat": "apsvietimas",
+   "price": 12,
+   "rate": 4.5,
+   "rev": 6,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Galia",
+     "60 W (LED)"
+    ],
+    [
+     "Spalvinė temperatūra",
+     "5600 K"
+    ],
+    [
+     "Komplekte",
+     "stovas, softboksas 60×60 cm"
+    ]
+   ]
+  },
+  {
+   "id": "sviesos-kubas",
+   "name": "Šviesos kubas 60 cm",
+   "brand": "Neewer",
+   "cat": "priedai",
+   "price": 6,
+   "rate": 4.4,
+   "rev": 5,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Dydis",
+     "60 × 60 × 60 cm"
+    ],
+    [
+     "Fonai",
+     "baltas, juodas, pilkas"
+    ],
+    [
+     "Komplekte",
+     "LED juosta, dėklas"
+    ]
+   ]
+  },
+  {
+   "id": "fonas-pilkas",
+   "name": "Popierinis fonas, pilkas 2,7 m",
+   "brand": "Colorama",
+   "cat": "fonai",
+   "price": 8,
+   "rate": 4.4,
+   "rev": 11,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker",
+   "specs": [
+    [
+     "Plotis",
+     "2,72 m"
+    ],
+    [
+     "Ilgis",
+     "11 m"
+    ],
+    [
+     "Spalva",
+     "pilka"
+    ]
+   ]
+  },
+  {
+   "id": "atsvaitas-110",
+   "name": "Atšvaitas 110 cm",
+   "brand": "Godox",
+   "cat": "priedai",
+   "price": 5,
+   "rate": 4.6,
+   "rev": 7,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Skersmuo",
+     "110 cm"
+    ],
+    [
+     "Paviršiai",
+     "5 viename: baltas, sidabrinis, auksinis, juodas, permatomas"
+    ],
+    [
+     "Komplekte",
+     "dėklas"
+    ]
+   ]
+  },
+  {
+   "id": "manfrotto-190",
+   "name": "Manfrotto trikojis 190",
+   "brand": "Manfrotto",
+   "cat": "priedai",
+   "price": 6,
+   "rate": 4.8,
+   "rev": 14,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Didžiausias aukštis",
+     "160 cm"
+    ],
+    [
+     "Apkrova",
+     "iki 7 kg"
+    ],
+    [
+     "Galva",
+     "rutulinė"
+    ]
+   ]
+  },
+  {
+   "id": "sony-a7iv",
+   "name": "Sony A7 IV",
+   "brand": "Sony",
+   "cat": "kameros",
+   "price": 29,
+   "rate": 4.7,
+   "rev": 9,
+   "owner": "tomas",
+   "status": "free",
+   "pick": "locker live",
+   "hidden": true,
+   "specs": [
+    [
+     "Jutiklis",
+     "Pilno kadro, 33 MP"
+    ],
+    [
+     "Vaizdo įrašymas",
+     "4K 60p"
+    ],
+    [
+     "Komplekte",
+     "2 baterijos, kroviklis"
+    ]
+   ]
+  },
+  {
+   "id": "sony-a7s3",
+   "name": "Sony A7S III",
+   "brand": "Sony",
+   "cat": "kameros",
+   "price": 45,
+   "rate": 4.9,
+   "rev": 15,
+   "owner": "egle",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Jutiklis",
+     "Pilno kadro, 12,1 MP"
+    ],
+    [
+     "Vaizdo įrašymas",
+     "4K 120p"
+    ],
+    [
+     "Komplekte",
+     "3 baterijos, kroviklis, CFexpress 160 GB"
+    ]
+   ]
+  },
+  {
+   "id": "sony-zve1",
+   "name": "Sony ZV-E1",
+   "brand": "Sony",
+   "cat": "kameros",
+   "price": 35,
+   "rate": 4.7,
+   "rev": 6,
+   "owner": "egle",
+   "status": "busy",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Jutiklis",
+     "Pilno kadro, 12,1 MP"
+    ],
+    [
+     "Vaizdo įrašymas",
+     "4K 60p"
+    ],
+    [
+     "Komplekte",
+     "2 baterijos, kroviklis"
+    ]
+   ]
+  },
+  {
+   "id": "sony-fe24105",
+   "name": "Sony FE 24-105 mm f/4 G",
+   "brand": "Sony",
+   "cat": "objektyvai",
+   "price": 20,
+   "rate": 4.8,
+   "rev": 9,
+   "owner": "egle",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Tvirtinimas",
+     "Sony E"
+    ],
+    [
+     "Židinio nuotolis",
+     "24–105 mm"
+    ],
+    [
+     "Šviesumas",
+     "f/4, stabilizacija"
+    ]
+   ]
+  },
+  {
+   "id": "sony-fe85",
+   "name": "Sony FE 85 mm f/1.8",
+   "brand": "Sony",
+   "cat": "objektyvai",
+   "price": 12,
+   "rate": 4.8,
+   "rev": 10,
+   "owner": "egle",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Tvirtinimas",
+     "Sony E"
+    ],
+    [
+     "Židinio nuotolis",
+     "85 mm"
+    ],
+    [
+     "Šviesumas",
+     "f/1.8"
+    ]
+   ]
+  },
+  {
+   "id": "amaran-200d",
+   "name": "Aputure Amaran 200d",
+   "brand": "Aputure",
+   "cat": "apsvietimas",
+   "price": 18,
+   "rate": 4.8,
+   "rev": 8,
+   "owner": "egle",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Galia",
+     "200 W (LED)"
+    ],
+    [
+     "Spalvinė temperatūra",
+     "5600 K"
+    ],
+    [
+     "Komplekte",
+     "stovas, softboksas"
+    ]
+   ]
+  },
+  {
+   "id": "manfrotto-502",
+   "name": "Manfrotto 502 vaizdo trikojis",
+   "brand": "Manfrotto",
+   "cat": "priedai",
+   "price": 12,
+   "rate": 4.7,
+   "rev": 5,
+   "owner": "egle",
+   "status": "free",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Didžiausias aukštis",
+     "150 cm"
+    ],
+    [
+     "Apkrova",
+     "iki 7 kg"
+    ],
+    [
+     "Galva",
+     "vaizdo (sklandaus judesio)"
+    ]
+   ]
+  },
+  {
+   "id": "rode-ntg",
+   "name": "Rode VideoMic NTG",
+   "brand": "Rode",
+   "cat": "priedai",
+   "price": 8,
+   "rate": 4.7,
+   "rev": 7,
+   "owner": "egle",
+   "status": "busy",
+   "pick": "locker live",
+   "specs": [
+    [
+     "Tipas",
+     "kryptingas mikrofonas"
+    ],
+    [
+     "Jungtis",
+     "3,5 mm ir USB-C"
+    ],
+    [
+     "Komplekte",
+     "vėjo apsauga, laidai"
+    ]
+   ]
+  },
+  {
+   "id": "fuji-xt5",
+   "name": "Fujifilm X-T5",
+   "brand": "Fujifilm",
+   "cat": "kameros",
+   "price": 32,
+   "rate": 4.8,
+   "rev": 12,
+   "owner": "lukas",
+   "status": "partial",
+   "pick": "live",
+   "specs": [
+    [
+     "Jutiklis",
+     "APS-C, 40 MP"
+    ],
+    [
+     "Vaizdo įrašymas",
+     "6,2K 30p"
+    ],
+    [
+     "Komplekte",
+     "2 baterijos, kroviklis"
+    ]
+   ]
+  },
+  {
+   "id": "fuji-1855",
+   "name": "Fujinon XF 18-55 mm f/2.8-4",
+   "brand": "Fujifilm",
+   "cat": "objektyvai",
+   "price": 10,
+   "rate": 4.7,
+   "rev": 8,
+   "owner": "lukas",
+   "status": "partial",
+   "pick": "live",
+   "specs": [
+    [
+     "Tvirtinimas",
+     "Fujifilm X"
+    ],
+    [
+     "Židinio nuotolis",
+     "18–55 mm"
+    ],
+    [
+     "Šviesumas",
+     "f/2.8–4, stabilizacija"
+    ]
+   ]
+  },
+  {
+   "id": "peak-trikojis",
+   "name": "Peak Design kelioninis trikojis",
+   "brand": "Peak Design",
+   "cat": "priedai",
+   "price": 8,
+   "rate": 4.8,
+   "rev": 6,
+   "owner": "lukas",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Didžiausias aukštis",
+     "152 cm"
+    ],
+    [
+     "Svoris",
+     "1,3 kg"
+    ],
+    [
+     "Galva",
+     "rutulinė"
+    ]
+   ]
+  },
+  {
+   "id": "canon-r50",
+   "name": "Canon EOS R50",
+   "brand": "Canon",
+   "cat": "kameros",
+   "price": 22,
+   "rate": 4.5,
+   "rev": 9,
+   "owner": "lukas",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Jutiklis",
+     "APS-C, 24,2 MP"
+    ],
+    [
+     "Vaizdo įrašymas",
+     "4K 30p"
+    ],
+    [
+     "Komplekte",
+     "baterija, kroviklis"
+    ]
+   ]
+  },
+  {
+   "id": "canon-rf1845",
+   "name": "Canon RF-S 18-45 mm",
+   "brand": "Canon",
+   "cat": "objektyvai",
+   "price": 6,
+   "rate": 4.4,
+   "rev": 5,
+   "owner": "lukas",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Tvirtinimas",
+     "Canon RF"
+    ],
+    [
+     "Židinio nuotolis",
+     "18–45 mm"
+    ],
+    [
+     "Šviesumas",
+     "f/4,5–6,3, stabilizacija"
+    ]
+   ]
+  },
+  {
+   "id": "manfrotto-compact",
+   "name": "Manfrotto Compact trikojis",
+   "brand": "Manfrotto",
+   "cat": "priedai",
+   "price": 4,
+   "rate": 4.3,
+   "rev": 4,
+   "owner": "lukas",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Didžiausias aukštis",
+     "155 cm"
+    ],
+    [
+     "Apkrova",
+     "iki 1,5 kg"
+    ],
+    [
+     "Galva",
+     "trijų krypčių"
+    ]
+   ]
+  },
+  {
+   "id": "lowepro-krepsys",
+   "name": "Lowepro fotokrepšys",
+   "brand": "Lowepro",
+   "cat": "priedai",
+   "price": 3,
+   "rate": 4.5,
+   "rev": 4,
+   "owner": "lukas",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Talpa",
+     "kamera ir 2 objektyvai"
+    ],
+    [
+     "Matmenys",
+     "26 × 18 × 34 cm"
+    ],
+    [
+     "Ypatybės",
+     "atsparus lietui"
+    ]
+   ]
+  },
+  {
+   "id": "nikon-z6ii",
+   "name": "Nikon Z6 II",
+   "brand": "Nikon",
+   "cat": "kameros",
+   "price": 40,
+   "rate": 4.6,
+   "rev": 14,
+   "owner": "darius",
+   "status": "busy",
+   "pick": "live",
+   "specs": [
+    [
+     "Jutiklis",
+     "Pilno kadro, 24,5 MP"
+    ],
+    [
+     "Vaizdo įrašymas",
+     "4K 60p"
+    ],
+    [
+     "Komplekte",
+     "2 baterijos, kroviklis"
+    ]
+   ]
+  },
+  {
+   "id": "nikon-z2470",
+   "name": "Nikon Z 24-70 mm f/4 S",
+   "brand": "Nikon",
+   "cat": "objektyvai",
+   "price": 15,
+   "rate": 4.7,
+   "rev": 7,
+   "owner": "darius",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Tvirtinimas",
+     "Nikon Z"
+    ],
+    [
+     "Židinio nuotolis",
+     "24–70 mm"
+    ],
+    [
+     "Šviesumas",
+     "f/4"
+    ]
+   ]
+  },
+  {
+   "id": "nikon-z70200",
+   "name": "Nikon Z 70-200 mm f/2.8 VR S",
+   "brand": "Nikon",
+   "cat": "objektyvai",
+   "price": 25,
+   "rate": 4.9,
+   "rev": 6,
+   "owner": "darius",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Tvirtinimas",
+     "Nikon Z"
+    ],
+    [
+     "Židinio nuotolis",
+     "70–200 mm"
+    ],
+    [
+     "Šviesumas",
+     "f/2.8, stabilizacija"
+    ]
+   ]
+  },
+  {
+   "id": "godox-v1",
+   "name": "Godox V1 blykstė",
+   "brand": "Godox",
+   "cat": "apsvietimas",
+   "price": 8,
+   "rate": 4.6,
+   "rev": 9,
+   "owner": "darius",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Galia",
+     "76 Ws"
+    ],
+    [
+     "Galva",
+     "apvali"
+    ],
+    [
+     "Suderinamumas",
+     "Nikon TTL"
+    ]
+   ]
+  },
+  {
+   "id": "nikon-enel15",
+   "name": "Nikon EN-EL15c baterijų rinkinys",
+   "brand": "Nikon",
+   "cat": "priedai",
+   "price": 4,
+   "rate": 4.5,
+   "rev": 3,
+   "owner": "darius",
+   "status": "free",
+   "pick": "live",
+   "specs": [
+    [
+     "Kiekis",
+     "3 baterijos"
+    ],
+    [
+     "Kroviklis",
+     "USB-C"
+    ],
+    [
+     "Tinka",
+     "Nikon Z6 II"
+    ]
+   ]
+  }
+ ],
+ "kits": [
+  {
+   "id": "vestuviu",
+   "name": "Vestuvių videografijos komplektas",
+   "owner": "egle",
+   "purpose": "Vestuvėms",
+   "cat": "vestuvems",
+   "has": "kamera objektyvas trikojis apsvietimas",
+   "price": 95,
+   "rate": 4.9,
+   "status": "free",
+   "pick": "locker live",
+   "short": "Kamera, 2 objektyvai, trikojis, apšvietimas",
+   "desc": "Viskas vestuvių filmavimui: kamera, kuri gerai filmuoja prietemoje, du objektyvai, vaizdo trikojis ir šviestuvas.",
+   "items": [
+    [
+     "sony-a7s3",
+     1
+    ],
+    [
+     "sony-fe24105",
+     1
+    ],
+    [
+     "sony-fe85",
+     1
+    ],
+    [
+     "manfrotto-502",
+     1
+    ],
+    [
+     "amaran-200d",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "portretai",
+   "name": "Portretų studijos komplektas",
+   "owner": "tomas",
+   "purpose": "Portretams",
+   "cat": "portretams",
+   "has": "apsvietimas trikojis",
+   "price": 36,
+   "rate": 4.8,
+   "status": "free",
+   "pick": "locker live",
+   "short": "Blykstė, fonas, trikojis, atšvaitas",
+   "desc": "Viskas, ko reikia portretų fotosesijai: šviesa, fonas ir atrama.",
+   "items": [
+    [
+     "godox-ad600",
+     1
+    ],
+    [
+     "fonas-pilkas",
+     1
+    ],
+    [
+     "atsvaitas-110",
+     1
+    ],
+    [
+     "manfrotto-190",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "keliones",
+   "name": "Kelionių fotografo komplektas",
+   "owner": "lukas",
+   "purpose": "Kelionėms",
+   "cat": "kelionems",
+   "has": "kamera objektyvas trikojis",
+   "price": 42,
+   "rate": 4.7,
+   "status": "partial",
+   "pick": "live",
+   "short": "Kamera, universalus objektyvas, trikojis",
+   "desc": "Lengva kamera, universalus objektyvas ir sulankstomas trikojis, kurie telpa į kuprinę.",
+   "items": [
+    [
+     "fuji-xt5",
+     1
+    ],
+    [
+     "fuji-1855",
+     1
+    ],
+    [
+     "peak-trikojis",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "produktai",
+   "name": "Produktų fotografavimo komplektas",
+   "owner": "tomas",
+   "purpose": "Produktams",
+   "cat": "produktams",
+   "has": "apsvietimas trikojis",
+   "price": 34,
+   "rate": 4.6,
+   "status": "free",
+   "pick": "locker live",
+   "short": "Šviesos kubas, 2 šviestuvai, fonas, trikojis",
+   "desc": "Produktų nuotraukoms el. parduotuvei: šviesos kubas, du vienodi šviestuvai, fonas ir trikojis.",
+   "items": [
+    [
+     "sviesos-kubas",
+     1
+    ],
+    [
+     "godox-sl60",
+     2
+    ],
+    [
+     "fonas-pilkas",
+     1
+    ],
+    [
+     "manfrotto-190",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vlog",
+   "name": "Vaizdo tinklaraštininko komplektas",
+   "owner": "egle",
+   "purpose": "Vaizdo įrašams",
+   "cat": "vaizdo podkastams",
+   "has": "kamera mikrofonas apsvietimas trikojis",
+   "price": 52,
+   "rate": 4.8,
+   "status": "busy",
+   "pick": "locker live",
+   "short": "Kamera, mikrofonas, šviestuvas, trikojis",
+   "desc": "Vaizdo tinklaraščiams ir podkastams: kamera, kryptingas mikrofonas, šviestuvas ir vaizdo trikojis.",
+   "items": [
+    [
+     "sony-zve1",
+     1
+    ],
+    [
+     "rode-ntg",
+     1
+    ],
+    [
+     "amaran-200d",
+     1
+    ],
+    [
+     "manfrotto-502",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "renginiai",
+   "name": "Renginių fotografo komplektas",
+   "owner": "darius",
+   "purpose": "Renginiams",
+   "cat": "renginiams",
+   "has": "kamera objektyvas apsvietimas",
+   "price": 64,
+   "rate": 4.7,
+   "status": "free",
+   "pick": "live",
+   "short": "Kamera, 2 objektyvai, blykstė, atsarginės baterijos",
+   "desc": "Renginiams ir koncertams: kamera, du objektyvai, blykstė ir atsarginės baterijos visai dienai.",
+   "items": [
+    [
+     "nikon-z6ii",
+     1
+    ],
+    [
+     "nikon-z2470",
+     1
+    ],
+    [
+     "nikon-z70200",
+     1
+    ],
+    [
+     "godox-v1",
+     1
+    ],
+    [
+     "nikon-enel15",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "pradziai",
+   "name": "Pradedančiojo komplektas",
+   "owner": "lukas",
+   "purpose": "Kita",
+   "cat": "kita",
+   "has": "kamera objektyvas trikojis",
+   "price": 30,
+   "rate": 4.5,
+   "status": "free",
+   "pick": "live",
+   "short": "Kamera, objektyvas, trikojis, krepšys",
+   "desc": "Pirmiesiems žingsniams fotografijoje: paprasta kamera, objektyvas, trikojis ir krepšys.",
+   "items": [
+    [
+     "canon-r50",
+     1
+    ],
+    [
+     "canon-rf1845",
+     1
+    ],
+    [
+     "manfrotto-compact",
+     1
+    ],
+    [
+     "lowepro-krepsys",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "interjeras",
+   "name": "Interjero fotografavimo komplektas",
+   "owner": "tomas",
+   "purpose": "Kita",
+   "cat": "kita",
+   "has": "kamera objektyvas trikojis",
+   "price": 48,
+   "rate": 4.6,
+   "status": "free",
+   "pick": "locker live",
+   "hidden": true,
+   "short": "Kamera, objektyvas, trikojis",
+   "desc": "Interjero ir nekilnojamojo turto nuotraukoms: kamera, platus objektyvas ir trikojis.",
+   "items": [
+    [
+     "sony-a7iii",
+     1
+    ],
+    [
+     "sony-fe2470",
+     1
+    ],
+    [
+     "manfrotto-190",
+     1
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+/* KADRAS maketas: prisitaikantis išdėstymas (telefonas, planšetė, nešiojamasis, platus monitorius) */
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;background:var(--bg);}
+body{width:100% !important;max-width:none !important;margin:0 !important;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;}
+img,svg,video{max-width:100%;}
+
+/* turinio plotis: iki 1200 px, mažesniuose ekranuose 24 px paraštės */
+.wrap{width:min(1200px,100% - 48px) !important;margin-left:auto !important;margin-right:auto !important;}
+body>.wrap{flex:1 0 auto;}
+/* viršus ir apačia visada per visą plotį, apačia prie ekrano apačios */
+.header,.footer{width:100%;}
+.footer{margin-top:60px !important;padding:11px 0 !important;}
+.footer .wrap{flex-wrap:wrap;gap:8px 24px;}
+
+/* antraštė */
+.header .wrap{height:auto !important;min-height:68px;flex-wrap:wrap;gap:8px 28px !important;padding:10px 0;}
+.nav{flex:1 1 auto;flex-wrap:wrap;}
+.hright{margin-left:auto;}
+.btn{white-space:nowrap;}
+
+/* lentelių veiksmų langelis: mygtukai su tarpu */
+.tr .c5:has(.btn){display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;align-items:center;}
+.acts2 .c5{flex:2.6;} .acts2 .c2{flex:1.4;}
+
+/* pavadinimai ir blokai */
+.h1{font-size:clamp(30px,5.2vw,46px) !important;}
+.h2{font-size:clamp(25px,4vw,32px) !important;}
+.pagehead{position:relative;overflow:hidden;padding:clamp(18px,3.6vw,30px) clamp(16px,3.6vw,36px) !important;}
+.legend{flex-wrap:wrap;}
+.pin{font-size:clamp(26px,8vw,40px) !important;letter-spacing:clamp(2px,1.6vw,10px) !important;}
+.map{height:clamp(260px,50vw,420px);}
+.overlay{position:fixed;}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(620px,calc(100vw - 32px));max-height:90vh;overflow:auto;}
+body #k-bar{max-width:calc(100vw - 24px);flex-wrap:wrap;justify-content:flex-end;}
+
+/* nešiojamasis / mažas monitorius */
+@media (max-width:1024px){
+  .grid4{grid-template-columns:repeat(3,1fr);}
+  [style*="grid-template-columns"]:not([style*="repeat("]){grid-template-columns:1fr !important;}
+  .acts2 .c5{flex:3;}
+}
+/* planšetė */
+@media (max-width:800px){
+  .grid4,.grid3{grid-template-columns:repeat(2,1fr);}
+  .grid2{grid-template-columns:1fr;}
+  [style*="repeat("]{grid-template-columns:repeat(2,1fr) !important;}
+  .row{flex-wrap:wrap;}
+  .steps{flex-direction:column;gap:14px;}
+  .step{padding-right:0;}
+  /* lentelė virsta kortelėmis */
+  .tr{flex-wrap:wrap;gap:6px 16px;}
+  .tr.th{display:none;}
+  .tr>div{flex:1 1 40% !important;min-width:130px;text-align:left !important;}
+  .tr>.c1{flex-basis:100% !important;}
+  .tr>.c5{flex-basis:100% !important;}
+  .tr .c5:has(.btn){justify-content:flex-start;}
+  .bars{gap:8px;} .blabels{gap:8px;}
+}
+/* telefonas */
+@media (max-width:720px){
+  .wrap{width:min(1200px,100% - 32px) !important;}
+  .header .wrap{gap:6px 12px !important;}
+  .header .logo{order:1;} .header .hright{order:2;}
+  .nav{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;}
+  .nav a{white-space:nowrap;}
+  .who .muted{display:none;}
+  .header .btn.sm,.header .btn{padding:8px 12px;font-size:13px;}
+  .panel{padding:18px;}
+  .calgrid{gap:4px;} .d{height:38px;font-size:12px;}
+}
+@media (max-width:560px){
+  .grid3{grid-template-columns:1fr;}
+  .grid4{grid-template-columns:repeat(2,1fr);gap:12px;}
+  .tr>div{flex-basis:100% !important;}
+  .btn.block,.btn{max-width:100%;}
+  body #k-bar{right:8px;bottom:8px;gap:6px;}
+  body #k-bar button{padding:6px 10px;font-size:12px;}
+}
+@media (max-width:380px){
+  .grid4{grid-template-columns:1fr;}
+}
+
+/* fiksuoto pločio formos/skydeliai tampa lankstūs */
+.panel[style*="width:"]{width:100% !important;max-width:640px;}
+.panel[style*="width:520px"]{max-width:520px;} .panel[style*="width:560px"]{max-width:560px;}
+.tabs{flex-wrap:wrap;}
+.row>.row{flex-wrap:wrap;}
+/* pagrindinis puslapis: didelis „hero“ blokas */
+[style*="padding:72px 64px"]{padding:clamp(28px,6vw,72px) clamp(20px,5vw,64px) !important;}
+@media (max-width:800px){
+  .row[style*="space-between"]{gap:12px;}
+}
+.grid2>*,.grid3>*,.grid4>*,[style*="display:grid"]>*{min-width:0;}
+
+/* ===== 2026-11-25: UX/UI pataisymai ===== */
+/* tikri formų laukai */
+input.input,select.input,textarea.input{font:inherit;font-size:14px;color:var(--text);width:100%;min-width:0;outline:none;}
+textarea.input{display:block;height:120px;padding:12px 14px;resize:vertical;}
+select.input{appearance:none;-webkit-appearance:none;padding-right:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236E695F' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;}
+.input::placeholder{color:var(--text-muted);opacity:1;}
+.input:hover{border-color:var(--border-light);}
+.input:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(235,94,40,.2);background:#fff;}
+input[type="search"].input::-webkit-search-cancel-button{cursor:pointer;}
+/* klaidų būsena */
+.field.err .input,.err>.input{border-color:var(--rust);background:#FDF5F3;}
+.field.err label{color:var(--rust);}
+.errmsg{color:var(--rust);font-size:13px;font-weight:500;margin-top:2px;display:flex;gap:6px;align-items:flex-start;}
+.errmsg::before{content:"!";flex:0 0 16px;height:16px;border-radius:50%;background:var(--rust);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px;}
+.panel.err,#kitbox.err{border-color:var(--rust);}
+/* pažymėtas langelis su varnele */
+.box.on{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%23252422' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;}
+/* fokusas visiems valdikliams */
+[tabindex]:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--flame);outline-offset:2px;}
+.header [tabindex]:focus-visible{outline-color:#FFFCF2;}
+/* skaitomumas: smulkiausias tekstas 13 px */
+.hint,.legend,.cbrand,.area,.crumbs,.side h4,.dow{font-size:13px;}
+.who .avatar{transition:box-shadow .15s;} .who:hover .avatar{box-shadow:0 0 0 2px var(--flame);}
+/* kalendorius: būsenos ne tik spalva */
+.cal .d.busy,.lg-busy{background:repeating-linear-gradient(135deg,var(--rust-dim) 0 5px,#EBC3BC 5px 7px) !important;}
+.cal .d.busy{text-decoration:line-through;color:#7A3A33;}
+.cal .d.past{background:transparent;color:#B3ACA0;border:1px dashed #DCDAD5;}
+.lg-past{background:transparent !important;border:1px dashed #B3ACA0;}
+.cal .d.block{text-decoration:line-through;}
+.calgrid{grid-template-columns:repeat(7,minmax(0,1fr)) !important;}
+.calgrid>*{min-width:0;}
+/* katalogas: paieška, filtrų mygtukas, tuščia būsena */
+.searchrow{display:flex;gap:10px;margin-bottom:16px;}
+.searchrow .input{flex:1;height:44px;}
+.filtbtn{display:none !important;}
+.k-empty{border:1px dashed var(--border-light);border-radius:10px;background:var(--surface-2);padding:40px 24px;text-align:center;}
+.k-empty b{display:block;font-size:17px;margin-bottom:6px;} .k-empty p{margin-bottom:16px;}
+.k-empty[hidden]{display:none;}
+/* poraštė: logotipas ir © per vidurį */
+.footer .fcenter{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-align:center;min-height:46px;}
+.footer .fcenter .logo{font-size:24px !important;line-height:1.1;}
+.footer .fcopy{font-size:12px;line-height:1.4;color:var(--silver);}
+/* komplekto sudėtis: įranga paspaudžiama */
+.tr[data-item] .go{margin-left:12px;font-size:20px;line-height:1;color:var(--text-muted);}
+.tr[data-item]:hover .iname{text-decoration:underline;}
+.tr[data-item]:hover .go{color:var(--amber-ink);}
+/* lipni rezervavimo juosta (tik telefone) */
+#k-cta{display:none;}
+/* pagrindinis: kategorijos */
+.catgrid>.panel:hover{box-shadow:0 0 0 2px var(--amber);}
+
+@media (max-width:1024px){
+  .filtbtn{display:inline-flex !important;}
+  #filters{display:none;}
+  #filters.open{display:block;margin-bottom:20px;}
+}
+/* mygtukų eilės persikelia, kai netelpa */
+.row:has(>.btn){flex-wrap:wrap;}
+/* nuotraukos */
+.thumb,.thumb-s{position:relative;overflow:hidden;}
+.thumb img.ph,.thumb-s img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.thumb .badge{z-index:1;}
+.thumb.prod-main{border-radius:12px;background:#F2F1EE !important;}
+/* kalendorius: pasirinktos dienos sodriai žalios (2026-11-30) */
+.cal .d.sel{background:#1E7A46 !important;color:#FFFFFF !important;font-weight:600;}
+.lg-sel{background:#1E7A46 !important;}
+.thumb.prod-main img.ph{object-fit:contain;}
+.hero-img{position:absolute;top:0;right:0;bottom:0;width:44%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 35%);mask-image:linear-gradient(90deg,transparent 0,#000 35%);}
+@media (min-width:901px){.hero .hero-text{max-width:58%;} .hero>div[style*="border-radius:50%"]{display:none;}}
+@media (max-width:900px){.hero-img{display:none;}}
+/* užimtumo filtras */
+.check .dot{flex-shrink:0;margin-right:-4px;}
+/* lentelės telefone: tvarkingos kortelės */
+@media (max-width:800px){
+  .cardtable .tr:not(.th){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:5px;align-items:center;padding:14px 16px;}
+  .cardtable .tr>[data-role]{flex:none !important;min-width:0 !important;text-align:left !important;}
+  .cardtable [data-role=title]{grid-column:1;grid-row:1;}
+  .cardtable [data-role=title]{display:block;}
+  .cardtable .has-thumb>[data-role=title]{display:flex;flex-wrap:nowrap !important;align-items:center;gap:12px;}
+  .cardtable [data-role=title] b{line-height:1.3;min-width:0;}
+  .cardtable [data-role=title] .thumb-s{flex-shrink:0;}
+  .cardtable [data-role=side]{grid-column:2;grid-row:1;justify-self:end;text-align:right !important;white-space:nowrap;}
+  .cardtable [data-role=meta]{grid-column:1/-1;font-size:13px;color:var(--text);display:flex;flex-wrap:wrap;gap:0 6px;align-items:baseline;}
+  .cardtable [data-role=meta][data-label]::before{content:attr(data-label) ":";color:var(--text-muted);}
+  .cardtable [data-role=meta] .muted{font-size:13px !important;}
+  .cardtable [data-role=action]{grid-column:1/-1;margin-top:6px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-start !important;}
+  .cardtable .has-thumb>[data-role=meta],.cardtable .has-thumb>[data-role=action]{padding-left:56px;}
+  /* komplekto sudėtis: pavadinimas ir kaina viršuje, gamintojas ir būsena po jais */
+  .cardtable .tr[data-item]>[data-role=meta]{grid-column:1;grid-row:2;color:var(--text-muted);}
+  .cardtable .tr[data-item]>.c4{grid-column:2;grid-row:2;justify-self:end;padding-left:0;}
+  .cardtable .tr[data-item] .price{font-size:15px;}
+}
+.cname,.cardtable [data-role=title] b{overflow-wrap:anywhere;}
+@media (max-width:360px){
+  .cardtable .tr:not([data-item])>[data-role=side]{grid-column:1/-1;grid-row:2;justify-self:start;}
+  [data-grid][style*="repeat("]{grid-template-columns:1fr !important;}
+}
+@media (max-width:400px){
+  .cardtable .has-thumb>[data-role=meta],.cardtable .has-thumb>[data-role=action]{padding-left:0;}
+  .cardtable .tr[data-item]>[data-role=meta]{padding-left:56px;}
+  .cardtable .tr[data-item] .price small{display:none;}
+}
+/* kategorijos: užrašai neišlenda už kortelės */
+.catgrid>.panel b{min-width:0;overflow-wrap:break-word;}
+@media (max-width:1240px){
+  .catgrid>.panel{flex-direction:column;justify-content:center;text-align:center;padding:16px 10px !important;gap:8px !important;}
+}
+@media (max-width:720px){
+  #k-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-top:1px solid var(--border);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.08);}
+  #k-cta b{font-size:18px;} #k-cta span{font-size:13px;color:var(--text-muted);}
+  #k-cta .btn{padding:11px 26px;}
+  body.has-cta #k-bar{bottom:78px;}
+  body.has-cta{padding-bottom:72px;}
+  .searchrow .input{height:42px;}
+  .pagehead.row .btn{width:100%;}
+  .row>input[type="search"].input{width:100% !important;}
+  .btn.block{width:100%;}
+  [style*="justify-content:flex-end"]>.btn,[style*="justify-content:space-between"]>.row>.btn{flex:1 1 auto;}
+}
+@media (max-width:560px){
+  .catgrid{gap:10px !important;}
+  .catgrid>.panel{padding:12px !important;gap:8px !important;flex-direction:row;justify-content:flex-start;text-align:left;}
+  .catgrid .thumb-s{width:32px !important;height:32px !important;}
+}
+@media (max-width:380px){
+  .grid4:has(>.stat){grid-template-columns:repeat(2,1fr);gap:10px;}
+  .stat{padding:14px;} .stat .n{font-size:26px;}
+  .catgrid{grid-template-columns:1fr !important;}
+}
+
+/* =====================================================================
+   TAMSI TEMA (2026-11-30): tamsiai pilkas fonas, beveik juoda juosta ir poraštė,
+   vyšninis akcentas #8E191C (vyšnių ruda #7E2F2F + #9D0208, 50/50).
+   ===================================================================== */
+:root{
+  --bg:#262626; --surface:#2F2F2F; --surface-2:#333333; --field:#1F1F1F;
+  --border:#3D3D3D; --border-light:#555555;
+  --text:#F2F2F2; --text-muted:#B0B0B0;
+  --amber:#8E191C; --amber-ink:#F28B8E; --amber-dim:#5A2A2D;
+  --flame:#8E191C; --charcoal:#161616; --silver:#B8B8B8;
+  --sage:#3DBE6E; --sage-dim:#1F3A2A; --rust:#FF8A80; --rust-dim:#44201F; --mustard:#E0B04A;
+  --logo-acc:#E5484D; color-scheme:dark;
+}
+html,body{background:var(--bg) !important;color:var(--text);}
+.h1,.h2,.h3,.panel h3,h1,h2,h3,h4,b,.cname,.crumbs b,.field label,.faq b,.step b,.stat .n{color:var(--text) !important;}
+.muted,.hint,.crumbs,.cbrand,.area,.dow,.legend,.side h4,.check,.step span,.blabels,.kv span:first-child,.price small,.pagehead p,.faq p,.who .muted{color:var(--text-muted) !important;}
+.amber,a.amber,.crumbs a:hover{color:var(--amber-ink) !important;}
+.price{color:var(--text) !important;}
+/* viršutinė juosta ir poraštė */
+.header{background:var(--charcoal) !important;border-bottom:3px solid var(--flame) !important;}
+.logo{color:#FFFFFF !important;} .logo span{color:var(--logo-acc) !important;}
+.nav a{color:var(--silver) !important;} .nav a:hover{color:#FFFFFF !important;}
+.nav a.on{background:var(--flame) !important;color:#FFFFFF !important;}
+.header .who,.header .who .muted{color:var(--silver) !important;}
+.who .avatar{background:var(--flame) !important;color:#FFFFFF !important;}
+.footer{background:var(--charcoal) !important;border-top-color:var(--flame) !important;}
+.footer .fcopy{color:var(--silver) !important;}
+/* mygtukai */
+.btn{background:var(--flame) !important;border-color:var(--flame) !important;color:#FFFFFF !important;}
+.btn:hover{filter:brightness(1.18) !important;}
+.btn.ghost,.header .btn.ghost{background:transparent !important;color:var(--text) !important;border-color:#5C5C5C !important;}
+.btn.danger{background:transparent !important;color:var(--rust) !important;border-color:var(--rust) !important;}
+.btn.off{background:#333333 !important;color:#A3A3A3 !important;border-color:#444444 !important;}
+#k-cta .btn{background:var(--flame) !important;}
+/* paviršiai */
+.card,.panel,.table,.stat,.modal,.side{background:var(--surface) !important;border-color:var(--border) !important;}
+.card:hover{border-color:#6A6A6A !important;}
+.pagehead,.hero{background:linear-gradient(105deg,#333333 0%,#2A2A2A 100%) !important;}
+.hero>div[style*="border-radius:50%"]{display:none !important;}
+.thumb{background:#333333 !important;} .thumb.prod-main{background:var(--surface) !important;}
+.thumb-s{background-color:#383838 !important;}
+.catgrid>.panel{background:var(--surface) !important;border-color:var(--border) !important;}
+.catgrid>.panel:hover{box-shadow:0 0 0 2px var(--flame) !important;}
+.catgrid .thumb-s{background:#FFFFFF !important;}
+.sec,.kv,.tr,.faq{border-color:var(--border) !important;}
+.tr.th{background:#2A2A2A !important;color:var(--text-muted) !important;}
+.badge{background:rgba(255,255,255,.94) !important;color:#252422 !important;border-color:transparent !important;}
+.num{background:var(--surface) !important;border-color:var(--logo-acc) !important;color:var(--text) !important;}
+.star{color:#F2C14E !important;}
+.pin{background:var(--field) !important;border:1px dashed var(--logo-acc) !important;color:var(--amber-ink) !important;}
+.timer{color:var(--amber-ink) !important;}
+.bars div{background:var(--amber-dim) !important;} .bars div.hi{background:var(--logo-acc) !important;}
+.bars{border-color:var(--border) !important;}
+.map{background:var(--surface) !important;border-color:var(--border) !important;}
+.overlay{background:rgba(0,0,0,.6) !important;}
+/* laukai ir pasirinkimai */
+.input,input.input,select.input,textarea.input{background:var(--field) !important;border-color:#4A4A4A !important;color:var(--text) !important;}
+.input::placeholder{color:#8A8A8A !important;}
+.input:focus{border-color:var(--logo-acc) !important;box-shadow:0 0 0 3px rgba(229,72,77,.25) !important;background:#191919 !important;}
+select.input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23B0B0B0' stroke-width='1.6'/%3E%3C/svg%3E") !important;background-repeat:no-repeat !important;background-position:right 14px center !important;}
+input[type="date"].input::-webkit-calendar-picker-indicator{filter:invert(.8);}
+.box,.radio{background:var(--field) !important;border-color:#6A6A6A !important;}
+.box.on{background-color:var(--flame) !important;border-color:var(--logo-acc) !important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%23FFFFFF' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;}
+.radio.on{border:5px solid var(--logo-acc) !important;background:#FFFFFF !important;}
+.tog{background:#555555 !important;} .tog.on{background:var(--logo-acc) !important;}
+.tab{border-color:#4A4A4A !important;color:var(--text-muted) !important;}
+.tab.on{background:#3D1E21 !important;color:#FFFFFF !important;border-color:var(--logo-acc) !important;}
+.drop{background:var(--field) !important;border-color:#5A5A5A !important;color:var(--text-muted) !important;}
+.field.err .input,.err>.input{background:#3A2323 !important;border-color:var(--rust) !important;}
+.field.err label,.errmsg{color:var(--rust) !important;}
+.errmsg::before{background:var(--rust) !important;color:#2A1414 !important;}
+.panel.err,#kitbox.err{border-color:var(--rust) !important;}
+[tabindex]:focus-visible,.btn:focus-visible,a:focus-visible,:focus-visible{outline-color:var(--amber-ink) !important;}
+/* būsenos */
+.pill.wait{background:#3B3024 !important;color:#F0C08A !important;}
+.pill.ready{background:#1F3A2A !important;color:#7FD6A0 !important;}
+.pill.out{background:#3A3A3A !important;color:#E0E0E0 !important;}
+.pill.done{background:#333333 !important;color:#AAAAAA !important;}
+.pill.cancel{background:#44201F !important;color:#FF9C94 !important;}
+.pill.decide{background:#3E3218 !important;color:#F2C966 !important;}
+.pill.pay{background:#3D1E21 !important;color:#F7A1A4 !important;border-color:#6B2B30 !important;}
+.note{background:var(--surface) !important;border-color:var(--border) !important;border-left-color:var(--logo-acc) !important;color:var(--text);}
+.note.ok{background:#233229 !important;border-color:#2F4A39 !important;border-left-color:var(--sage) !important;}
+.note.warn{background:#3A2323 !important;border-color:#553333 !important;border-left-color:var(--rust) !important;}
+.dot{background:#3DBE6E;} .dot.partial{background:#E0B04A;} .dot.busy{background:#E5484D;}
+/* kalendorius */
+.cal .d.free{background:#26332B !important;color:#A8D8B9 !important;}
+.cal .d.busy,.lg-busy{background:repeating-linear-gradient(135deg,#3D2626 0 5px,#4A2C2C 5px 7px) !important;color:#C9A3A3 !important;}
+.cal .d.past{background:transparent !important;border-color:#4A4A4A !important;color:#6F6F6F !important;}
+.lg-past{border-color:#6F6F6F !important;}
+.cal .d.block{background:#3A3A3A !important;color:#A8A8A8 !important;}
+.cal .d.sel,.lg-sel{background:#1E7A46 !important;color:#FFFFFF !important;}
+.legend i[style*="sage-dim"]{background:#26332B !important;border:1px solid #3E5A48;}
+.cal .d.sel{box-shadow:inset 0 0 0 2px #4CC27F;}
+/* maketo pagalbiniai elementai */
+#k-bar button{background:var(--surface) !important;color:var(--text) !important;border-color:#555555 !important;}
+#k-cta{background:#1F1F1F !important;border-top-color:var(--border) !important;}
+#k-cta span{color:var(--text-muted) !important;}
+.k-empty{background:var(--surface) !important;border-color:#555555 !important;}
+#k-toast{border:1px solid #444444;}
+/* spalvos, įrašytos tiesiai style atributuose (šviesūs paviršiai -> tamsūs) */
+[style*="background:#EDECE8"],[style*="background:#E4E2DD"],[style*="background:#E5E4E0"],[style*="background:#EFEEEA"]{background:#383838 !important;}
+[style*="background:#F4F3F0"],[style*="background:#F7F6F4"],[style*="background:#F2F1EE"],[style*="background:#FAFAF8"],[style*="background:var(--surface-2)"]{background:#333333 !important;}
+[style*="background:#FFFFFF"],[style*="background:#fff;"],[style*="background:#fff\""]{background:var(--surface) !important;}
+[style*="border-color:#DCDAD5"]{border-color:var(--border) !important;}
+[style*="background:#D7D5D0"],[style*="background:#D3D1CB"],[style*="background:#DCDAD5"]{background:#3A3A3A !important;}
+[style*="linear-gradient(110deg"]{background:linear-gradient(105deg,#333333 0%,#2A2A2A 100%) !important;}
+[style*="color:#5A564E"]{color:var(--text-muted) !important;}
+.thumb-s[style*="border:1px dashed"]{background:var(--field) !important;color:var(--text-muted) !important;}
+/* Lentelės: didesnis tarpas iki dešiniojo krašto (kompiuteryje) */
+@media (min-width:801px){ .table .tr{padding-right:36px;} }
+@media (min-width:1100px){ .table .tr .c2 .muted{white-space:nowrap;} }
+@media (min-width:801px){ .table .tr>.c5:not(:has(.btn)):not(.acts2 *){flex:1.1;} }
+
+/* Būsenos žymė – tik teksto pločio; konflikto veiksmų mygtukai – vienodo pločio */
+.tr .pill{white-space:nowrap;}
+@media (min-width:801px){ .table .tr>.cbus{flex:0 0 212px;} }
+.tr .c5.kfacts{display:grid;grid-template-columns:minmax(160px,max-content);justify-content:end;gap:6px;}
+.tr .c5.kfacts .btn{width:100%;}
